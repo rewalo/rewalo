@@ -7,8 +7,7 @@
 </p>
 
 ## About Me
-- **Age:** 20
-- Passionate about **coding**, **cybersecurity**, and **hardware** 
+- Passionate about **Information Technologies** and **Software Development** 
 - Always curious about how things work, from low-level code to circuits  
 - Strive to **improve my skills** and grow as a developer 
 
